@@ -1,0 +1,12 @@
+node_modules/
+coverage/
+.env
+.env.*
+!.env.example
+data/runtime/
+*.log
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo

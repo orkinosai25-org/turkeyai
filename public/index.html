@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Plan a multi-center Türkiye trip with local synthetic data and transparent constraints.">
+    <title>Türkiye Route Planner</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <p class="eyebrow">OFFLINE TRAVEL PLANNING</p>
+      <h1>Build a better route through Türkiye.</h1>
+      <p>Compare a multi-center trip using seasonal activity rules, synthetic lodging, and local transit fixtures.</p>
+    </header>
+    <main>
+      <section class="panel" aria-labelledby="planner-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">TRIP CONSTRAINTS</p>
+            <h2 id="planner-title">Plan your itinerary</h2>
+          </div>
+          <span class="offline-badge">Runs offline</span>
+        </div>
+        <form id="planner-form">
+          <label>
+            Ordered route
+            <input id="route" name="route" value="istanbul,cappadocia,erciyes" required>
+            <small>City IDs, in order. Example: istanbul,bodrum,oludeniz,antalya</small>
+          </label>
+          <div class="form-grid">
+            <label>Start date<input id="start-date" type="date" required></label>
+            <label>Total nights<input id="nights" type="number" min="2" max="30" value="6" required></label>
+            <label>Travelers<input id="travellers" type="number" min="1" max="20" value="2" required></label>
+            <label>Maximum budget<input id="budget" type="number" min="0" placeholder="No limit"></label>
+          </div>
+          <div class="form-grid">
+            <label>
+              Pace
+              <select id="pace">
+                <option value="relaxed">Relaxed</option>
+                <option value="balanced" selected>Balanced</option>
+                <option value="fast">Fast</option>
+              </select>
+            </label>
+            <label>
+              Activity requirements (JSON)
+              <input id="activities" value='{"erciyes":"skiing"}'>
+            </label>
+          </div>
+          <fieldset>
+            <legend>Packing</legend>
+            <label class="check"><input type="checkbox" name="gear" value="ski-gear" checked> Ski gear</label>
+            <label class="check"><input type="checkbox" name="gear" value="warm-layers" checked> Warm layers</label>
+          </fieldset>
+          <button type="submit">Find itineraries</button>
+        </form>
+        <p id="status" class="status" aria-live="polite"></p>
+      </section>
+      <section id="results" class="results" aria-live="polite"></section>
+    </main>
+    <footer>
+      <p>All catalog prices, routes, and availability are synthetic examples. No live booking or external services.</p>
+    </footer>
+  </body>
+</html>

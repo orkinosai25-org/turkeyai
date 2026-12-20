@@ -1,0 +1,130 @@
+{
+  "cities": [
+    {
+      "id": "istanbul",
+      "name": "Istanbul",
+      "region": "Marmara",
+      "activities": {
+        "sightseeing": { "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "gear": [] },
+        "food": { "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "gear": [] }
+      },
+      "lodgings": [
+        { "id": "ist-harbor-house", "name": "Harbor House (synthetic)", "nightlyRate": 82, "rooms": 12, "maxGuestsPerRoom": 3, "minimumStay": 1, "blackouts": [] },
+        { "id": "ist-old-town-inn", "name": "Old Town Inn (synthetic)", "nightlyRate": 118, "rooms": 8, "maxGuestsPerRoom": 4, "minimumStay": 2, "blackouts": [] }
+      ]
+    },
+    {
+      "id": "cappadocia",
+      "name": "Cappadocia",
+      "region": "Central Anatolia",
+      "activities": {
+        "sightseeing": { "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "gear": [] },
+        "balloon-viewing": { "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "gear": ["warm-layers"] }
+      },
+      "lodgings": [
+        { "id": "cap-stone-lodge", "name": "Stone Lodge (synthetic)", "nightlyRate": 96, "rooms": 10, "maxGuestsPerRoom": 3, "minimumStay": 1, "blackouts": [] },
+        { "id": "cap-valley-house", "name": "Valley House (synthetic)", "nightlyRate": 145, "rooms": 5, "maxGuestsPerRoom": 4, "minimumStay": 2, "blackouts": ["2027-01-01"] }
+      ]
+    },
+    {
+      "id": "bodrum",
+      "name": "Bodrum",
+      "region": "Aegean",
+      "activities": {
+        "sightseeing": { "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "gear": [] },
+        "beach": { "months": [5, 6, 7, 8, 9, 10], "gear": [] },
+        "boat-tour": { "months": [5, 6, 7, 8, 9, 10], "gear": [] }
+      },
+      "lodgings": [
+        { "id": "bodrum-garden-stay", "name": "Garden Stay (synthetic)", "nightlyRate": 108, "rooms": 9, "maxGuestsPerRoom": 3, "minimumStay": 2, "blackouts": [] },
+        { "id": "bodrum-town-rooms", "name": "Town Rooms (synthetic)", "nightlyRate": 88, "rooms": 14, "maxGuestsPerRoom": 2, "minimumStay": 1, "blackouts": [] }
+      ]
+    },
+    {
+      "id": "oludeniz",
+      "name": "Ölüdeniz",
+      "region": "Aegean",
+      "activities": {
+        "sightseeing": { "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "gear": [] },
+        "beach": { "months": [5, 6, 7, 8, 9, 10], "gear": [] },
+        "boat-tour": { "months": [5, 6, 7, 8, 9, 10], "gear": [] }
+      },
+      "lodgings": [
+        { "id": "olu-pine-hotel", "name": "Pine Hotel (synthetic)", "nightlyRate": 92, "rooms": 11, "maxGuestsPerRoom": 3, "minimumStay": 1, "blackouts": [] },
+        { "id": "olu-lagoon-inn", "name": "Lagoon Inn (synthetic)", "nightlyRate": 132, "rooms": 6, "maxGuestsPerRoom": 4, "minimumStay": 2, "blackouts": [] }
+      ]
+    },
+    {
+      "id": "antalya",
+      "name": "Antalya",
+      "region": "Mediterranean",
+      "activities": {
+        "sightseeing": { "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "gear": [] },
+        "beach": { "months": [5, 6, 7, 8, 9, 10], "gear": [] },
+        "boat-tour": { "months": [5, 6, 7, 8, 9, 10], "gear": [] }
+      },
+      "lodgings": [
+        { "id": "ant-citrus-hotel", "name": "Citrus Hotel (synthetic)", "nightlyRate": 86, "rooms": 15, "maxGuestsPerRoom": 3, "minimumStay": 1, "blackouts": [] },
+        { "id": "ant-coast-rooms", "name": "Coast Rooms (synthetic)", "nightlyRate": 124, "rooms": 10, "maxGuestsPerRoom": 4, "minimumStay": 2, "blackouts": [] }
+      ]
+    },
+    {
+      "id": "uludag",
+      "name": "Uludağ",
+      "region": "Marmara",
+      "activities": {
+        "sightseeing": { "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "gear": [] },
+        "skiing": { "months": [12, 1, 2, 3], "gear": ["ski-gear", "warm-layers"] }
+      },
+      "lodgings": [
+        { "id": "ulu-slope-lodge", "name": "Slope Lodge (synthetic)", "nightlyRate": 152, "rooms": 9, "maxGuestsPerRoom": 4, "minimumStay": 2, "blackouts": [] },
+        { "id": "ulu-forest-inn", "name": "Forest Inn (synthetic)", "nightlyRate": 119, "rooms": 8, "maxGuestsPerRoom": 3, "minimumStay": 1, "blackouts": [] }
+      ]
+    },
+    {
+      "id": "erciyes",
+      "name": "Erciyes",
+      "region": "Central Anatolia",
+      "activities": {
+        "sightseeing": { "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "gear": [] },
+        "skiing": { "months": [12, 1, 2, 3], "gear": ["ski-gear", "warm-layers"] }
+      },
+      "lodgings": [
+        { "id": "erc-snow-lodge", "name": "Snow Lodge (synthetic)", "nightlyRate": 138, "rooms": 7, "maxGuestsPerRoom": 4, "minimumStay": 2, "blackouts": [] },
+        { "id": "erc-mountain-inn", "name": "Mountain Inn (synthetic)", "nightlyRate": 105, "rooms": 10, "maxGuestsPerRoom": 3, "minimumStay": 1, "blackouts": [] }
+      ]
+    },
+    {
+      "id": "palandoken",
+      "name": "Palandöken",
+      "region": "Eastern Anatolia",
+      "activities": {
+        "sightseeing": { "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "gear": [] },
+        "skiing": { "months": [12, 1, 2, 3], "gear": ["ski-gear", "warm-layers"] }
+      },
+      "lodgings": [
+        { "id": "pal-summit-hotel", "name": "Summit Hotel (synthetic)", "nightlyRate": 146, "rooms": 8, "maxGuestsPerRoom": 4, "minimumStay": 2, "blackouts": [] },
+        { "id": "pal-pine-lodge", "name": "Pine Lodge (synthetic)", "nightlyRate": 112, "rooms": 9, "maxGuestsPerRoom": 3, "minimumStay": 1, "blackouts": [] }
+      ]
+    }
+  ],
+  "transitEdges": [
+    { "from": "istanbul", "to": "cappadocia", "mode": "flight", "durationHours": 1.5, "fare": 132, "connectionBufferMinutes": 90, "transferMinutes": 35, "closedMonths": [] },
+    { "from": "istanbul", "to": "cappadocia", "mode": "coach", "durationHours": 10, "fare": 48, "connectionBufferMinutes": 25, "transferMinutes": 20, "closedMonths": [] },
+    { "from": "istanbul", "to": "bodrum", "mode": "flight", "durationHours": 1.25, "fare": 118, "connectionBufferMinutes": 90, "transferMinutes": 40, "closedMonths": [] },
+    { "from": "istanbul", "to": "bodrum", "mode": "coach", "durationHours": 9.5, "fare": 44, "connectionBufferMinutes": 25, "transferMinutes": 20, "closedMonths": [] },
+    { "from": "istanbul", "to": "uludag", "mode": "coach", "durationHours": 4.5, "fare": 27, "connectionBufferMinutes": 25, "transferMinutes": 50, "closedMonths": [] },
+    { "from": "istanbul", "to": "erciyes", "mode": "flight", "durationHours": 1.5, "fare": 142, "connectionBufferMinutes": 90, "transferMinutes": 65, "closedMonths": [] },
+    { "from": "istanbul", "to": "palandoken", "mode": "flight", "durationHours": 2, "fare": 156, "connectionBufferMinutes": 90, "transferMinutes": 55, "closedMonths": [] },
+    { "from": "cappadocia", "to": "erciyes", "mode": "regional-transfer", "durationHours": 4, "fare": 29, "connectionBufferMinutes": 15, "transferMinutes": 20, "closedMonths": [4, 5, 6, 7, 8, 9, 10, 11] },
+    { "from": "cappadocia", "to": "antalya", "mode": "flight", "durationHours": 1.25, "fare": 112, "connectionBufferMinutes": 90, "transferMinutes": 40, "closedMonths": [] },
+    { "from": "bodrum", "to": "oludeniz", "mode": "coach", "durationHours": 4.75, "fare": 31, "connectionBufferMinutes": 20, "transferMinutes": 20, "closedMonths": [] },
+    { "from": "bodrum", "to": "oludeniz", "mode": "ferry", "durationHours": 3.25, "fare": 42, "connectionBufferMinutes": 35, "transferMinutes": 30, "closedMonths": [12, 1, 2] },
+    { "from": "oludeniz", "to": "antalya", "mode": "coach", "durationHours": 3.5, "fare": 22, "connectionBufferMinutes": 20, "transferMinutes": 25, "closedMonths": [] },
+    { "from": "oludeniz", "to": "antalya", "mode": "ferry", "durationHours": 3.75, "fare": 35, "connectionBufferMinutes": 35, "transferMinutes": 30, "closedMonths": [12, 1, 2] },
+    { "from": "antalya", "to": "istanbul", "mode": "flight", "durationHours": 1.25, "fare": 105, "connectionBufferMinutes": 90, "transferMinutes": 35, "closedMonths": [] },
+    { "from": "erciyes", "to": "istanbul", "mode": "flight", "durationHours": 1.5, "fare": 142, "connectionBufferMinutes": 90, "transferMinutes": 60, "closedMonths": [] },
+    { "from": "uludag", "to": "istanbul", "mode": "coach", "durationHours": 4.5, "fare": 27, "connectionBufferMinutes": 25, "transferMinutes": 50, "closedMonths": [] },
+    { "from": "palandoken", "to": "istanbul", "mode": "flight", "durationHours": 2, "fare": 156, "connectionBufferMinutes": 90, "transferMinutes": 55, "closedMonths": [] }
+  ]
+}

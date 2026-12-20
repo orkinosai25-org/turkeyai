@@ -1,0 +1,16 @@
+{
+  "name": "turkiye-route-planner",
+  "version": "2.0.0",
+  "private": false,
+  "description": "Offline multi-center itinerary planning with seasonal and lodging constraints",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test",
+    "check": "node --check index.js && node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
