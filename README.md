@@ -342,13 +342,13 @@ The application is designed to be deployed on:
 
 ## 📝 License
 
-This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+This project is licensed under the MIT License. See [LICENSE](LICENSE) and [NOTICE](NOTICE) for details.
 
 ---
 
 ## 🤝 Contributing
 
-This is a private project. For contributions, please contact OrkinosAI Ltd.
+Contributions are welcome via pull requests.
 
 ---
 
