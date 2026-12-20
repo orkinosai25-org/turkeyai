@@ -342,7 +342,7 @@ The application is designed to be deployed on:
 
 ## 📝 License
 
-Copyright © 2024 OrkinosAI Ltd. All rights reserved.
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
 
 ---
 
